@@ -1,6 +1,70 @@
-[07:15:33] [User Authenticator #26/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
-[07:15:38] [Server thread/INFO]: D3rFisch[/[2a02:908:3614:a180:80b7:1667:3c2f:3c51]:51970] logged in with entity id 417612 at (929.384480514066, 85.0, 1531.178219301231)
-[07:15:38] [Server thread/INFO]: D3rFisch joined the game
-[07:15:43] [Server thread/INFO]: D3rFisch lost connection: Disconnected
-[07:15:43] [Server thread/INFO]: D3rFisch left the game
-[07:16:43] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[10:23:47] [ServerMain/WARN]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[10:23:47] [ServerMain/WARN]: resource-pack-id missing, using default of 96669ccd-6692-39c8-90fe-d4631e1b169f
+[10:23:47] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[10:23:47] [ServerMain/INFO]: Starting upgrade for world "world"
+[10:23:47] [ServerMain/INFO]: Upgrading progress: 0%
+[10:23:47] [ServerMain/INFO]: File system capabilities: FileSystemCapabilities[atomicMove=true, hardLinks=true]
+[10:23:47] [ServerMain/INFO]: Applying file structure changes for world "world"
+[10:23:47] [ServerMain/INFO]: Moving new hardlinked world to top level
+[10:23:47] [ServerMain/INFO]: Start cleanup
+[10:23:47] [ServerMain/INFO]: Moving out old world folder
+[10:23:47] [ServerMain/INFO]: Moving in new world folder
+[10:23:47] [ServerMain/INFO]: Done applying file structure changes for world "world". Cleaning up outdated data...
+[10:23:47] [ServerMain/INFO]: Upgrade done for world "world"
+[10:23:48] [ServerMain/INFO]: Loaded 1585 recipes
+[10:23:48] [ServerMain/INFO]: Loaded 1688 advancements
+[10:23:49] [Server thread/INFO]: Starting minecraft server version 26.2
+[10:23:49] [Server thread/INFO]: Loading properties
+[10:23:49] [Server thread/INFO]: Default game type: SURVIVAL
+[10:23:49] [Server thread/INFO]: Generating keypair
+[10:23:49] [Server thread/INFO]: Starting Minecraft server on *:25565
+[10:23:49] [Server thread/INFO]: Preparing level "world"
+[10:23:49] [Server thread/INFO]: Loading 0 persistent chunks...
+[10:23:49] [Server thread/INFO]: Time elapsed: 11 ms
+[10:23:49] [Server thread/INFO]: Done (0.228s)! For help, type "help"
+[10:23:49] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[10:23:49] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[10:23:49] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[10:23:49] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[10:23:49] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[10:23:49] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[10:23:49] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[10:24:49] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[10:30:46] [User Authenticator #1/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[10:30:54] [Server thread/INFO]: D3rFisch[/192.168.178.20:61475] logged in with entity id 140 at (929.384480514066, 85.0, 1531.178219301231)
+[10:30:54] [Server thread/INFO]: D3rFisch joined the game
+[10:31:30] [Server thread/INFO]: Villager Villager['Villager'/180, l='ServerLevel[world]', x=928.36, y=62.94, z=1453.37] died, message: 'Villager was slain by Zombie'
+[10:35:55] [Server thread/INFO]: Villager Villager['Villager'/73, l='ServerLevel[world]', x=945.46, y=83.00, z=1569.76] died, message: 'Villager was slain by Zombie'
+[10:36:29] [Server thread/INFO]: Villager Villager['Farmer'/178, l='ServerLevel[world]', x=917.43, y=70.88, z=1473.82] died, message: 'Farmer was slain by Zombie'
+[10:37:31] [Server thread/INFO]: Villager Villager['Farmer'/88, l='ServerLevel[world]', x=934.30, y=91.00, z=1565.59] died, message: 'Farmer was slain by Zombie'
+[10:37:55] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[10:37:55] [Server thread/INFO]: D3rFisch left the game
+[10:38:01] [User Authenticator #2/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[10:38:03] [Server thread/INFO]: D3rFisch[/192.168.178.20:57749] logged in with entity id 1458 at (920.4040625955795, 86.0, 1528.1545784623859)
+[10:38:03] [Server thread/INFO]: D3rFisch joined the game
+[10:41:01] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[10:41:01] [Server thread/INFO]: D3rFisch left the game
+[10:42:01] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[10:42:38] [User Authenticator #3/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[10:42:41] [Server thread/INFO]: D3rFisch[/192.168.178.20:56413] logged in with entity id 2838 at (848.2855596328757, 75.0, 1480.2835102011861)
+[10:42:41] [Server thread/INFO]: D3rFisch joined the game
+[10:50:21] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[10:50:21] [Server thread/INFO]: D3rFisch left the game
+[10:51:20] [User Authenticator #4/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[10:51:21] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[10:51:23] [Server thread/INFO]: D3rFisch[/192.168.178.20:49599] logged in with entity id 6243 at (950.9606330402382, 78.9375, 1523.7876829929044)
+[10:51:23] [Server thread/INFO]: D3rFisch joined the game
+[10:51:43] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[10:51:43] [Server thread/INFO]: D3rFisch left the game
+[10:52:43] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[10:53:19] [User Authenticator #5/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[10:53:22] [Server thread/INFO]: D3rFisch[/192.168.178.20:65349] logged in with entity id 6687 at (949.9823842996105, 78.9375, 1523.0764099019389)
+[10:53:22] [Server thread/INFO]: D3rFisch joined the game
+[11:00:36] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[11:00:36] [Server thread/INFO]: D3rFisch left the game
+[11:01:36] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[11:02:53] [User Authenticator #6/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[11:02:56] [Server thread/INFO]: D3rFisch[/192.168.178.20:54611] logged in with entity id 8417 at (920.4837386570623, -43.0, 1415.0409238240384)
+[11:02:56] [Server thread/INFO]: D3rFisch joined the game
+[11:23:20] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[11:23:20] [Server thread/INFO]: D3rFisch left the game
