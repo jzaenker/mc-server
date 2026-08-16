@@ -11,3 +11,14 @@
 [08:17:23] [Server thread/INFO]: D3rFisch lost connection: Disconnected
 [08:17:23] [Server thread/INFO]: D3rFisch left the game
 [08:18:23] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[09:12:15] [User Authenticator #9/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[09:12:17] [Server thread/INFO]: D3rFisch[/192.168.178.20:61671] logged in with entity id 30020 at (917.6980658532859, 83.0, 1513.5726623704927)
+[09:12:17] [Server thread/INFO]: D3rFisch joined the game
+[09:30:33] [Server thread/INFO]: D3rFisch has made the advancement [Spooky Scary Skeleton]
+[09:44:57] [Server thread/INFO]: Villager Villager['Villager'/35321, l='ServerLevel[world]', x=982.13, y=70.00, z=1561.70] died, message: 'Villager was slain by Zombie'
+[09:52:22] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[09:52:22] [Server thread/INFO]: D3rFisch left the game
+[09:53:22] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[09:56:41] [User Authenticator #10/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
+[09:56:44] [Server thread/INFO]: D3rFisch[/192.168.178.20:58393] logged in with entity id 40471 at (923.5005542111268, 83.5625, 1526.2572549650586)
+[09:56:44] [Server thread/INFO]: D3rFisch joined the game
