@@ -22,3 +22,6 @@
 [09:56:41] [User Authenticator #10/INFO]: UUID of player D3rFisch is 94a575ef-062b-4a58-b7bc-3c88059283f6
 [09:56:44] [Server thread/INFO]: D3rFisch[/192.168.178.20:58393] logged in with entity id 40471 at (923.5005542111268, 83.5625, 1526.2572549650586)
 [09:56:44] [Server thread/INFO]: D3rFisch joined the game
+[10:01:59] [Server thread/INFO]: D3rFisch lost connection: Disconnected
+[10:01:59] [Server thread/INFO]: D3rFisch left the game
+[10:02:59] [Server thread/INFO]: Server empty for 60 seconds, pausing
