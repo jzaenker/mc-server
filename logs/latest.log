@@ -1,4 +1,4 @@
-[17:33:39] [Netty Epoll IO #7/ERROR]: Error sending packet clientbound/minecraft:disconnect
+[17:35:04] [Netty Epoll IO #9/ERROR]: Error sending packet clientbound/minecraft:disconnect
 io.netty.handler.codec.EncoderException: Sending unknown packet 'clientbound/minecraft:disconnect'
 	at net.minecraft.network.codec.IdDispatchCodec.encode(IdDispatchCodec.java:50)
 	at net.minecraft.network.codec.IdDispatchCodec.encode(IdDispatchCodec.java:14)
@@ -34,7 +34,7 @@ io.netty.handler.codec.EncoderException: Sending unknown packet 'clientbound/min
 	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
-[17:46:48] [Netty Epoll IO #8/ERROR]: Error sending packet clientbound/minecraft:disconnect
+[17:47:36] [Netty Epoll IO #10/ERROR]: Error sending packet clientbound/minecraft:disconnect
 io.netty.handler.codec.EncoderException: Sending unknown packet 'clientbound/minecraft:disconnect'
 	at net.minecraft.network.codec.IdDispatchCodec.encode(IdDispatchCodec.java:50)
 	at net.minecraft.network.codec.IdDispatchCodec.encode(IdDispatchCodec.java:14)
