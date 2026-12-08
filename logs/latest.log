@@ -70,3 +70,9 @@ io.netty.handler.codec.EncoderException: Sending unknown packet 'clientbound/min
 	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
+[09:42:39] [User Authenticator #3/INFO]: UUID of player GameVerseMaster is 077b7ced-a2af-41be-8a2c-8d97d93d6eea
+[09:42:41] [Server thread/INFO]: GameVerseMaster[/10.10.0.1:21713] logged in with entity id 708 at (9.5, 75.0, 9.5)
+[09:42:41] [Server thread/INFO]: GameVerseMaster joined the game
+[09:42:45] [Server thread/INFO]: GameVerseMaster lost connection: Disconnected
+[09:42:45] [Server thread/INFO]: GameVerseMaster left the game
+[09:43:45] [Server thread/INFO]: Server empty for 60 seconds, pausing
