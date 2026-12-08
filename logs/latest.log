@@ -76,3 +76,4 @@ io.netty.handler.codec.EncoderException: Sending unknown packet 'clientbound/min
 [09:42:45] [Server thread/INFO]: GameVerseMaster lost connection: Disconnected
 [09:42:45] [Server thread/INFO]: GameVerseMaster left the game
 [09:43:45] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[11:21:42] [Server thread/INFO]: /10.10.0.1:61680 lost connection: Internal Exception: io.netty.handler.codec.DecoderException: java.io.IOException: Packet login/serverbound/minecraft:hello (ServerboundHelloPacket) was larger than I expected, found 1 bytes extra whilst reading packet serverbound/minecraft:hello
